@@ -5,3 +5,6 @@ __pycache__/
 coverage.xml
 reports/
 sbom-*.json
+
+# macOS Finder metadata
+.DS_Store
